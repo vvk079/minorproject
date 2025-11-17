@@ -1,0 +1,131 @@
+/* Clean dark background */
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  padding: 30px;
+}
+
+.container {
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* Card design */
+.card, .meta-card, .stats-card, .summary-box, .legend-box {
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.35);
+  margin-bottom: 25px;
+}
+
+.grid4 {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Heatmap images */
+.card img {
+  width: 300px;
+  height: 300px;
+  image-rendering: pixelated;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #000; /* clean dark frame */
+}
+
+/* Scale below heatmap */
+.scale-text {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #aaa;
+  text-align: center;
+}
+
+/* Legend bar */
+.legend-box {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.legend-bar {
+  height: 25px;
+  width: 60%;
+  margin: 10px auto;
+  border-radius: 10px;
+  background: linear-gradient(
+    to right,
+    #b6c0e8,
+    #00ff7f,
+    #ffff00,
+    #ff3300
+  );
+}
+
+.legend-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 60%;
+  margin: auto;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.legend-info {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* Upload box */
+.upload-box {
+  margin-bottom: 25px;
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Buttons */
+button {
+  margin-left: 15px;
+  padding: 10px 18px;
+  font-size: 14px;
+  background: #ff6633;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff7b4d;
+}
+
+.insight-box {
+  background: #181818;
+  padding: 25px;
+  margin-top: 40px;
+  border-radius: 10px;
+  border-left: 5px solid #00bcd4;
+  line-height: 1.6;
+}
+
+.insight-box ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.insight-box li {
+  margin-bottom: 15px;
+}
+
+.red-text {
+  color: #ff5252;
+  font-weight: bold;
+}
+
+
